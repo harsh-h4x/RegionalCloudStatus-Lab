@@ -1,0 +1,94 @@
+{
+  "schema": "regional-cloud-status/reproducibility-provenance/v1",
+  "status": "author-review draft; not peer reviewed",
+  "recorded_utc": "2026-12-26",
+  "repository": "https://github.com/harsh-h4x/RegionalCloudStatus-Lab",
+  "source_commit": "f2715940a7b1858479201f4de6c9c9902f6b220a",
+  "git_object_hash_algorithm": "sha1",
+  "artifact_pointers": [
+    {
+      "path": "README.md",
+      "git_blob_sha1": "e01f60a4d37f994207d6719734ff7290d98201e5"
+    },
+    {
+      "path": "CITATION.cff",
+      "git_blob_sha1": "abd68fc840a46a37c0e7659a6d11d17b59eef51a"
+    },
+    {
+      "path": "manuscript.md",
+      "git_blob_sha1": "0d75607b5a00a6e49faebcda3b5a89a38d51bf9a"
+    },
+    {
+      "path": "manuscript.tex",
+      "git_blob_sha1": "2180e0e0b4d51428c9910b7628d32c0952336551"
+    },
+    {
+      "path": "results-summary.json",
+      "git_blob_sha1": "c627bd8dc71f4d9dd824a68c9ca92638cfb67be9"
+    },
+    {
+      "path": "ingest_archive.py",
+      "git_blob_sha1": "ddcb4a1be2d022b41e2f5105113cb09b252dea20"
+    },
+    {
+      "path": "analyze_archive.py",
+      "git_blob_sha1": "9486b032398b8cc22f8ac5a834c8547cc4d90d57"
+    },
+    {
+      "path": "supplemental_analysis.py",
+      "git_blob_sha1": "be0f75c77c9e51ef8864b4e30d355965ec788bba"
+    },
+    {
+      "path": "independent_check.py",
+      "git_blob_sha1": "4648fac8292028fbab258182e01f8a34270f0a2a"
+    },
+    {
+      "path": "plot_results.py",
+      "git_blob_sha1": "e82fee8cc56591fc240ebc4ee7a2dcf3a432ed5e"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha1": "35d9200b480f50e73260d6cbb04e10ffe316d059"
+    },
+    {
+      "path": "figures/temporal.png",
+      "git_blob_sha1": "301656519deb9d8afd660b259be55e79f8c65dc2"
+    }
+  ],
+  "upstream": {
+    "repository": "https://github.com/outages/gcp-outages",
+    "pinned_commit": "1cccb9f1f68d888414b23cf62974c91a5ae16a37",
+    "path": "gcp_outages.json",
+    "relationship": "unofficial public archival input; retrieve separately; source narrative and normalized archive not redistributed"
+  },
+  "environment": {
+    "core": "Python 3.10+ standard library and Git",
+    "figures": "Matplotlib and NumPy; exact versions not locked in the current artifact"
+  },
+  "pipeline": [
+    "python ingest_archive.py archive",
+    "python analyze_archive.py",
+    "python supplemental_analysis.py",
+    "python independent_check.py",
+    "python plot_results.py"
+  ],
+  "reported_counts": {
+    "attempted_archive_revisions": 5028,
+    "valid_json_snapshots": 5023,
+    "eligible_closed_incidents": 200,
+    "active_retained_updates": 811,
+    "non_global_final_substitution_disagreements": 100,
+    "first_observed_matched_messages_24h": 766,
+    "first_observed_scope_changes": 13,
+    "onset_revision_cases": 186,
+    "onset_revision_changes": 139
+  },
+  "verification_scope": "Recorded Git blob identities from the specified public source commit and compared reported aggregates with results-summary.json. This metadata update did not rerun the original archive analysis. Blob IDs identify Git file contents; they are not SHA-256 checksums, cryptographic signatures, or proof of authenticity.",
+  "publication": {
+    "doi": null,
+    "journal": null,
+    "peer_reviewed": false,
+    "archive_deposit_claimed": false
+  },
+  "rights": "MIT license covers original analysis and rendering scripts only; manuscript and upstream materials not automatically relicensed."
+}
