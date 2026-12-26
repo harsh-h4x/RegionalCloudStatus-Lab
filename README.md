@@ -21,6 +21,7 @@ The full analysis was independently checked against the referenced Git blobs. Th
 ## Manuscript and methods
 - [Author-review manuscript](manuscript.md) · [LaTeX source](manuscript.tex)
 - [Aggregate result data](results-summary.json) · [citation metadata](CITATION.cff)
+- [Machine-readable reproducibility provenance](reproducibility.json) · [release/archive preparation checklist](docs/RELEASE_ARCHIVE_CHECKLIST.md)
 
 ## Reproduce
 The public repository contains original code and aggregate results. The upstream Google Cloud narratives and the normalized per-update archive are not redistributed. The source archive is unofficial, [outages/gcp-outages](https://github.com/outages/gcp-outages); review its source terms. Pinned tip: 1cccb9f1f68d888414b23cf62974c91a5ae16a37.
