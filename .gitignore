@@ -1,0 +1,14 @@
+archive/
+archive_factual_index.json
+snapshot_inventory.csv
+ingest_summary.json
+incident_results.csv
+terminal_update_results.csv
+temporal_update_results.csv
+onset_revision_results.csv
+results.json
+__pycache__/
+*.aux
+*.log
+*.out
+*.toc

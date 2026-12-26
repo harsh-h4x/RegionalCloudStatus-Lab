@@ -1,0 +1,476 @@
+{
+  "archive": {
+    "pin": "1cccb9f1f68d888414b23cf62974c91a5ae16a37",
+    "snapshots_attempted": 5028,
+    "valid_snapshots": 5023,
+    "bad_snapshots": [
+      [
+        "fef68080ca22df44c45570d97e050e61a28a8c36",
+        "2021-11-14T11:25:06+00:00",
+        "Expecting value: line 1 column 1 (char 0)"
+      ],
+      [
+        "7018e8a261f75a3f02d1cc5821d2082797edc875",
+        "2025-01-29T03:48:45+00:00",
+        "Expecting value: line 1 column 1 (char 0)"
+      ],
+      [
+        "773532bff6214d4be2ea2febc6f33ae696b84a6a",
+        "2025-08-13T06:52:40+00:00",
+        "Expecting value: line 1 column 1 (char 0)"
+      ],
+      [
+        "9e70dd7523b270ca382e460fc7758e164e79460a",
+        "2025-08-16T09:40:27+00:00",
+        "Expecting value: line 1 column 1 (char 0)"
+      ],
+      [
+        "5f942151995e8d5ea30b7eea31ceac220dac2128",
+        "2025-08-16T11:10:22+00:00",
+        "Expecting value: line 1 column 1 (char 0)"
+      ]
+    ],
+    "stable_ids": 993,
+    "legacy_numbers": 33,
+    "duplicate_incident_ids": 0,
+    "nonmonotone_commit_time": 0
+  },
+  "flow": {
+    "all_stable_ids": 993,
+    "latest_closed": 993,
+    "closed_structured_final": 860,
+    "closed_with_active": 361,
+    "active_missing_or_empty": 161,
+    "eligible_incidents": 200,
+    "no_active_updates": 499,
+    "missing_final_location_array": 133
+  },
+  "alignment": {
+    "adjacent": 1154,
+    "same": 271,
+    "positive": 1214
+  },
+  "archive_update_matching": {
+    "matched_updates_not_retained": 5
+  },
+  "sensitivity": {
+    "non-global": {
+      "n": 811,
+      "differ": 100,
+      "shared": 7732,
+      "omitted": 67,
+      "added": 1036
+    },
+    "all-ids": {
+      "n": 811,
+      "differ": 123,
+      "shared": 7942,
+      "omitted": 68,
+      "added": 1066
+    },
+    "region-format": {
+      "n": 811,
+      "differ": 74,
+      "shared": 7534,
+      "omitted": 65,
+      "added": 827
+    },
+    "through-end": {
+      "n": 710,
+      "differ": 88,
+      "shared": 7164,
+      "omitted": 65,
+      "added": 998
+    },
+    "first-active": {
+      "n": 200,
+      "differ": 26,
+      "shared": 1901,
+      "omitted": 39,
+      "added": 185
+    }
+  },
+  "cohort": {
+    "incidents": 200,
+    "incident_any_disagree": 33,
+    "incident_with_omissions": 5,
+    "incident_with_additions": 29,
+    "both": 1,
+    "incident_union_update_only": 42,
+    "incident_union_final_only": 1,
+    "first_begin": "2022-03-18T22:20:00+00:00",
+    "last_begin": "2026-10-20T06:00:00+00:00",
+    "per_incident_active": {
+      "min": 1,
+      "p25": 1,
+      "median": 3.0,
+      "p75": 5,
+      "max": 41
+    }
+  },
+  "year": {
+    "2022": {
+      "n": 240,
+      "differ": 17,
+      "shared": 2273,
+      "omitted": 0,
+      "added": 237,
+      "incidents": 50,
+      "incidents_disagree": 5
+    },
+    "2023": {
+      "n": 249,
+      "differ": 33,
+      "shared": 2506,
+      "omitted": 0,
+      "added": 403,
+      "incidents": 63,
+      "incidents_disagree": 13
+    },
+    "2024": {
+      "n": 239,
+      "differ": 24,
+      "shared": 2184,
+      "omitted": 25,
+      "added": 209,
+      "incidents": 70,
+      "incidents_disagree": 11
+    },
+    "2025": {
+      "n": 33,
+      "differ": 12,
+      "shared": 711,
+      "omitted": 31,
+      "added": 181,
+      "incidents": 10,
+      "incidents_disagree": 2
+    },
+    "2026": {
+      "n": 50,
+      "differ": 14,
+      "shared": 58,
+      "omitted": 11,
+      "added": 6,
+      "incidents": 7,
+      "incidents_disagree": 2
+    }
+  },
+  "after_end": {
+    "n": 101,
+    "disagree": {
+      "n": 101,
+      "differ": 12,
+      "shared": 568,
+      "omitted": 2,
+      "added": 38
+    }
+  },
+  "cluster_resampling": {
+    "seed": 20261226,
+    "replicates": 10000,
+    "p2_5": 0.07516778523489932,
+    "p97_5": 0.1793193717277487,
+    "median": 0.12265331664580725
+  },
+  "temporal_flow": {
+    "eligible_terminal_updates": 811,
+    "not_first_structured_in_open_incident": 44,
+    "first_structured_in_open_incident": 767,
+    "first_structured_not_populated_active": 1
+  },
+  "temporal": {
+    "1": {
+      "n": 746,
+      "incidents": 185,
+      "first_vs_retained": {
+        "n": 746,
+        "differ": 13,
+        "shared": 7333,
+        "omitted": 97,
+        "added": 21
+      },
+      "first_vs_final": {
+        "n": 746,
+        "differ": 89,
+        "shared": 7320,
+        "omitted": 110,
+        "added": 952
+      },
+      "retained_vs_final": {
+        "n": 746,
+        "differ": 86,
+        "shared": 7291,
+        "omitted": 63,
+        "added": 981
+      },
+      "lag_seconds": {
+        "min": 11.0,
+        "p25": 302.0,
+        "median": 588.0,
+        "p75": 935.0,
+        "max": 3384.0
+      },
+      "text_hash_changed": 77,
+      "modified_changed": 264,
+      "region_only_scope_changed": 8,
+      "any_scope_changed_including_global": 18
+    },
+    "6": {
+      "n": 766,
+      "incidents": 185,
+      "first_vs_retained": {
+        "n": 766,
+        "differ": 13,
+        "shared": 7427,
+        "omitted": 97,
+        "added": 21
+      },
+      "first_vs_final": {
+        "n": 766,
+        "differ": 91,
+        "shared": 7412,
+        "omitted": 112,
+        "added": 952
+      },
+      "retained_vs_final": {
+        "n": 766,
+        "differ": 88,
+        "shared": 7383,
+        "omitted": 65,
+        "added": 981
+      },
+      "lag_seconds": {
+        "min": 11.0,
+        "p25": 312.0,
+        "median": 605.5,
+        "p75": 973.0,
+        "max": 11588.0
+      },
+      "text_hash_changed": 78,
+      "modified_changed": 269,
+      "region_only_scope_changed": 8,
+      "any_scope_changed_including_global": 18
+    },
+    "24": {
+      "n": 766,
+      "incidents": 185,
+      "first_vs_retained": {
+        "n": 766,
+        "differ": 13,
+        "shared": 7427,
+        "omitted": 97,
+        "added": 21
+      },
+      "first_vs_final": {
+        "n": 766,
+        "differ": 91,
+        "shared": 7412,
+        "omitted": 112,
+        "added": 952
+      },
+      "retained_vs_final": {
+        "n": 766,
+        "differ": 88,
+        "shared": 7383,
+        "omitted": 65,
+        "added": 981
+      },
+      "lag_seconds": {
+        "min": 11.0,
+        "p25": 312.0,
+        "median": 605.5,
+        "p75": 973.0,
+        "max": 11588.0
+      },
+      "text_hash_changed": 78,
+      "modified_changed": 269,
+      "region_only_scope_changed": 8,
+      "any_scope_changed_including_global": 18
+    },
+    "168": {
+      "n": 766,
+      "incidents": 185,
+      "first_vs_retained": {
+        "n": 766,
+        "differ": 13,
+        "shared": 7427,
+        "omitted": 97,
+        "added": 21
+      },
+      "first_vs_final": {
+        "n": 766,
+        "differ": 91,
+        "shared": 7412,
+        "omitted": 112,
+        "added": 952
+      },
+      "retained_vs_final": {
+        "n": 766,
+        "differ": 88,
+        "shared": 7383,
+        "omitted": 65,
+        "added": 981
+      },
+      "lag_seconds": {
+        "min": 11.0,
+        "p25": 312.0,
+        "median": 605.5,
+        "p75": 973.0,
+        "max": 11588.0
+      },
+      "text_hash_changed": 78,
+      "modified_changed": 269,
+      "region_only_scope_changed": 8,
+      "any_scope_changed_including_global": 18
+    },
+    "all_nonnegative": {
+      "n": 766,
+      "incidents": 185,
+      "first_vs_retained": {
+        "n": 766,
+        "differ": 13,
+        "shared": 7427,
+        "omitted": 97,
+        "added": 21
+      },
+      "first_vs_final": {
+        "n": 766,
+        "differ": 91,
+        "shared": 7412,
+        "omitted": 112,
+        "added": 952
+      },
+      "retained_vs_final": {
+        "n": 766,
+        "differ": 88,
+        "shared": 7383,
+        "omitted": 65,
+        "added": 981
+      },
+      "lag_seconds": {
+        "min": 11.0,
+        "p25": 312.0,
+        "median": 605.5,
+        "p75": 973.0,
+        "max": 11588.0
+      },
+      "text_hash_changed": 78,
+      "modified_changed": 269,
+      "region_only_scope_changed": 8,
+      "any_scope_changed_including_global": 18
+    }
+  },
+  "onset_revisions": {
+    "excluded": {
+      "initial_closed": 14
+    },
+    "by_hours": {
+      "1": {
+        "n": 182,
+        "changed": 136,
+        "earlier": 132,
+        "later": 4,
+        "nonzero_shift_seconds": {
+          "n": 136,
+          "min": -1120919.0,
+          "median": -4935.0,
+          "max": 777600.0
+        },
+        "abs_shift_seconds": {
+          "n": 136,
+          "min": 2.0,
+          "median": 5249.5,
+          "max": 1120919.0
+        }
+      },
+      "6": {
+        "n": 186,
+        "changed": 139,
+        "earlier": 135,
+        "later": 4,
+        "nonzero_shift_seconds": {
+          "n": 139,
+          "min": -1120919.0,
+          "median": -4840.0,
+          "max": 777600.0
+        },
+        "abs_shift_seconds": {
+          "n": 139,
+          "min": 2.0,
+          "median": 5030.0,
+          "max": 1120919.0
+        }
+      },
+      "24": {
+        "n": 186,
+        "changed": 139,
+        "earlier": 135,
+        "later": 4,
+        "nonzero_shift_seconds": {
+          "n": 139,
+          "min": -1120919.0,
+          "median": -4840.0,
+          "max": 777600.0
+        },
+        "abs_shift_seconds": {
+          "n": 139,
+          "min": 2.0,
+          "median": 5030.0,
+          "max": 1120919.0
+        }
+      },
+      "168": {
+        "n": 186,
+        "changed": 139,
+        "earlier": 135,
+        "later": 4,
+        "nonzero_shift_seconds": {
+          "n": 139,
+          "min": -1120919.0,
+          "median": -4840.0,
+          "max": 777600.0
+        },
+        "abs_shift_seconds": {
+          "n": 139,
+          "min": 2.0,
+          "median": 5030.0,
+          "max": 1120919.0
+        }
+      }
+    },
+    "all_nonnegative": {
+      "n": 186,
+      "changed": 139
+    }
+  },
+  "incident_macro_disagreement": 0.10663877788877789,
+  "severity": {
+    "high": {
+      "incidents": 58,
+      "n": 248,
+      "different": 43,
+      "omitted": 39,
+      "added": 679
+    },
+    "low": {
+      "incidents": 3,
+      "n": 7,
+      "different": 0,
+      "omitted": 0,
+      "added": 0
+    },
+    "medium": {
+      "incidents": 139,
+      "n": 556,
+      "different": 57,
+      "omitted": 28,
+      "added": 357
+    }
+  },
+  "archive_observation_gap_hours": {
+    "n": 5022,
+    "min": 0.09166666666666666,
+    "median": 1.35,
+    "max": 1234.6472222222221
+  }
+}
