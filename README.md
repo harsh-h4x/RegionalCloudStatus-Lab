@@ -1,5 +1,7 @@
 # Temporal Leakage in Regional Cloud Incident Benchmarks
 
+**[Explore the live Regional Cloud Status dashboard →](https://harsh-h4x.github.io/demos/research/regional/)** — Filter the published aggregate results by year, severity and sensitivity definition; compare observation-lag thresholds and export the displayed data. Retrospective research, not a live outage monitor.
+
 > Reproducible measurement research · author-review draft · **not peer reviewed**
 
 A longitudinal study of public Google Cloud Service Health communication records.
