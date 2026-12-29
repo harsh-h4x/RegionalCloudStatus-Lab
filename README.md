@@ -47,3 +47,5 @@ Core analysis uses Python 3.10+ standard library. Plotting uses Matplotlib and N
 This is an exploratory retrospective sample, not a census of all public or private incidents. Git commit times are proxies for archival observation rather than provider delivery timestamps. The manuscript and scripts were AI-assisted and remain subject to the human author's final review. No DOI, journal publication or peer-review acceptance is claimed. Code license applies to original analysis code only; third-party material and the manuscript are not automatically relicensed.
 
 Read the [manuscript limitations](manuscript.md#8-threats-to-validity) before interpreting the results.
+
+**Verification checked 29 December 2026:** [4/4 CI jobs passed](https://github.com/harsh-h4x/RegionalCloudStatus-Lab/actions/runs/52415860455) for Linux and Windows Python 3.10/3.12 aggregate verification checks; this does not establish independent archive reproduction, manuscript acceptance or completed author review. This records the tested revision, not a new production-readiness certification.
