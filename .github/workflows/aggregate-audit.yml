@@ -1,0 +1,31 @@
+name: Aggregate audit
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python verify_summary.py
+      - name: Verify rejection of modified aggregate
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+          from verify_summary import audit
+          r = json.loads(Path("results-summary.json").read_text(encoding="utf-8"))
+          p = json.loads(Path("reproducibility.json").read_text(encoding="utf-8"))
+          assert audit(r, p)["passed"]
+          r["year"]["2022"]["differ"] += 1
+          assert not audit(r, p)["passed"]
